@@ -1,0 +1,1 @@
+{"name":"snoop","private":true,"type":"module","scripts":{"dev":"vite","build":"vite build"},"dependencies":{"@supabase/supabase-js":"^2","react":"^18","react-dom":"^18"},"devDependencies":{"vite":"^6","typescript":"^5","@types/react":"^18","@types/react-dom":"^18"}}
